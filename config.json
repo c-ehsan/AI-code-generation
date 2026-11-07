@@ -1,1 +1,1 @@
-{"model_name":["./models/qwen2.5_instruct"],"dataset_name":["flytech/python-codes-25k"]}
+{"model_name":["./models/qwen2.5_instruct"],"dataset_name":["flytech/python-codes-25k"],"Lora_config_path":["Peft_model_configuration"]}
